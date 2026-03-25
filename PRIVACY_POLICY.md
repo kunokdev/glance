@@ -26,13 +26,13 @@ All data stays on your device and within your browser profile.
 
 ## What the Extension Does NOT Do
 
-- ❌ Does not collect analytics or telemetry
-- ❌ Does not track browsing history
-- ❌ Does not send any data to external servers
-- ❌ Does not use cookies
-- ❌ Does not display ads
-- ❌ Does not sell or share data with third parties
-- ❌ Does not access page content, form data, or passwords
+- Does not collect analytics or telemetry
+- Does not track browsing history
+- Does not send any data to external servers
+- Does not use cookies
+- Does not display ads
+- Does not sell or share data with third parties
+- Does not access page content, form data, or passwords
 
 ## Permissions Explained
 
