@@ -1,0 +1,16 @@
+name: Want to contribute
+description: Open this if you'd like to help build the project
+labels: [contributing]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the interest. Drop a few words about yourself and what you'd like to work on, and I'll get back to you.
+  - type: textarea
+    id: about
+    attributes:
+      label: Tell me a bit about yourself and what you'd like to contribute
+      description: |
+        e.g. background, projects you've built, what part of Tabs at a Glance interests you (extension code, design / UX, docs, dev-tooling, etc.)
+    validations:
+      required: true
